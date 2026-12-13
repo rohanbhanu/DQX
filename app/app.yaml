@@ -1,0 +1,12 @@
+# Databricks Apps manifest. Add a "SQL warehouse" resource with key "sql_warehouse" in the app settings.
+command: ["streamlit", "run", "app.py", "--server.port", "8000", "--server.address", "0.0.0.0", "--server.headless", "true"]
+env:
+  - name: DATABRICKS_WAREHOUSE_ID
+    valueFrom: sql_warehouse
+  - name: DQX_CATALOG
+    value: workspace
+  - name: DQX_SCHEMA
+    value: dqx_claims
+  # Optional: id of the Databricks Job that runs notebook 07. Enables the in-app "Run revalidation" button.
+  - name: DQX_REVALIDATION_JOB_ID
+    value: ""
