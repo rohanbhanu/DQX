@@ -24,5 +24,6 @@ Raw claims -> Bronze Delta -> DQX rules + reference checks -> Valid Delta / Quar
 
 ## DQX
 DQX supports apply_checks_and_split and metadata-based variants. DQX Studio is a separate no-code UI; a custom approval dashboard requires additional app/workflow/Delta state.
-https://databrickslabs.github.io/dqx/docs/guide/quality_checks_apply/
-https://databrickslabs.github.io/dqx/docs/installation/
+- https://databrickslabs.github.io/dqx/docs/guide/quality_checks_apply/
+- https://databrickslabs.github.io/dqx/docs/installation/
+- Git Library:https://github.com/rohanbhanu/DQX
